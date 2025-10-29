@@ -98,7 +98,6 @@ router.get('/api/users/:_id/logs', (req, res) => {
         _id: user._id,
         username: user.username,
         count: totalFiltered,
-        returned: formatted.length,
         log: formatted
     });
 });
